@@ -1,12 +1,348 @@
 {
- "updated": "2026-12-20T14:13:55.772802+00:00",
+ "updated": "2026-12-20T18:44:10.357939+00:00",
  "items": [
   {
    "source": "The Hindu",
-   "title": "‘Vaikunta Ekadasi’ fervour grips Rayalaseema districts",
-   "text": "Temples across Chittoor, Annamayya and Sri Sathya Sai districts wear a festive look with colourful decorations, flowers and illumination, while specia",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/vaikunta-ekadasi-fervour-grips-rayalaseema-districts/article71838079.ece",
-   "date": "2026-12-20T14:08:36+00:00"
+   "title": "Laser-lit weddings put pilots’ vision at risk near Delhi’s IGI Airport",
+   "text": "Delhi recorded 147 laser-interference incidents in 2025, accounting for nearly 30% of the incidents reported across 21 major airports; police say two ",
+   "url": "https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece",
+   "date": "2026-12-20T18:27:54+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+   "text": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:28:51+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "US Senate bans sexual relations between members and staff",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5",
+   "date": "2026-12-20T17:46:35+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Assam: Minister Pijush Hazarika alleges Tablighi Jamaat members incited crowd during Nellie violence",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOUZ6ZTg4MEE0bEZCYlJxVjRDRnBVQkNmZWY2TEZBdnp2UUZqRTRnQ1p4Z24zbFlBaFd6bmFvRDByU3ZaVExoOVRaQ2h2UzczY0liMFNZT3Jta2ptZDhaYUFVbHp0a2RNMG8yeThNMmZSM1Z6QVhYS2QtaV9uTjhIZFdrMlE3N3ZGVEx6OUl2ajVqalZTOWo3YzNXdC1JMGR1NDV0RTlWQktlYUxFc05VTkNtRnRFYWZKSmdmUnBaMkJZLWlJQW1tbWNPbk1ZeW1SVy1vSU95Qm9QdmI3aFFwMFRaOEtqZmJTSUM2WGRDWGMzZw?oc=5",
+   "date": "2026-12-20T17:24:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "SRMIST honours 54 distinguished alumni",
+   "text": "",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/srmist-honours-54-distinguished-alumni/article71836247.ece",
+   "date": "2026-12-20T18:20:48+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Spurs make WSL strides as Man Utd seek forward power",
+   "text": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite d",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:12:52+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "'Dunesday' movie battle sets Hollywood record",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+   "date": "2026-12-20T17:46:03+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Bigg Boss 20 finale: Arishfa Khan's journey ends at fifth position",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUWRYd2xOYWgwRXZma2cwNUdRbkFWbVpXV0lEUnZGdld0ZGhpa0dOVHR6RGt2N1hoV3dFRl9qZ1FidFlDaXJHZko4dUtPRVBIb0tINGd5REFfdnUyd1hqN3ZVSFdXZWdiQkI2MXRVZlRlNlREZXhVZjV5X1lZdnhOOGtKNEZFMlF2c0VWRmZzc1FFZmU4Y0I4UVZrRVp1dXczSFhKVEk2SWxJTHloZDgySU9QblZCczQzanRpZTJ5c2hrX1pvdTF1RWRqNA?oc=5",
+   "date": "2026-12-20T17:06:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Street musicians take centre stage at GCC’s ‘Awesome Weekend’",
+   "text": "The Chennai Corporation is seeking to widen participation beyond existing groups and encourage more bands and local musicians to apply for permission ",
+   "url": "https://www.thehindu.com/news/cities/chennai/street-musicians-take-centre-stage-at-gccs-awesome-weekend/article71835899.ece",
+   "date": "2026-12-20T18:15:49+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T17:57:08+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Manchester Utd hit rock bottom ahead of Arsenal clash after Crystal Palace draw",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0dmeVdrcGZmc0hKQko2bW54Rl9velhUcnE0Q2JqNFFVbnMtUTdqaG9mOXhVR01TbkpIREhSY0pDUmpyRF9nTGhSSE5tR3NOUi1Ha1NjVU1pNkl3ems4Y2lvMGo2VHN1LTF5eWc3bWxXaEgwX21kcXlFNFd6dHQ4S2lDcF9DMjlKNzF4OVM2MWc0Nm5HOXM0RDRaNk12X0wwVGJjVTdsV05hbjlWV0dCQVJuQms2eFJPVTNiOU9kUFRKS25z?oc=5",
+   "date": "2026-12-20T17:42:42+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Gday Namaste Initiative",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yUm9WcVpFeUc3dzloaXV1eE0wRkdoaUQtOVBibVhGMi05YWZoUUFRTm5YNFZOSDBRaUpaV1ZGUnVkeHJ3TnhZWDFiYlduYW1ldjNOZEFvei00QnF3eE5jcTA3MA?oc=5",
+   "date": "2026-12-20T16:21:17+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
+   "text": "",
+   "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
+   "date": "2026-12-20T18:13:39+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Moyes questions desire as Everton's season continues to drift",
+   "text": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T17:50:14+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Iraqi, Kurdish authorities strike international borders deal after tensions",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
+   "date": "2026-12-20T17:30:12+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Womens Test Debut",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbF93WTRUX3FKMmFmS2Q1VTFuTXZTdkk5VzRudFVCMTdQeUhLUXhqcG16dktUWE9Od1pJWnN1STNOMEJJa0pMa3ZHN21aMUl5d0t3Mnp4RUZIRWc?oc=5",
+   "date": "2026-12-20T16:19:07+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "DMK will never act against interests of minorities: Stalin",
+   "text": "He alleges that the TVK-led government has cheated people in the name of ‘change’",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
+   "date": "2026-12-20T18:13:37+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "England still 'miles off' despite SA win - Root",
+   "text": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T17:47:56+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
+   "date": "2026-12-20T17:12:20+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "17 Billion Pounds",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6YmJCRGVMdmJMWmpwN056N040R21nZTRBV3lnSktzYXlQT1BBWVhKSmlpaXJLeldJTzJHa3ZrUG9KNmU2X29uenlvc09faVFCY0lxbHIxV1NtLW8?oc=5",
+   "date": "2026-12-20T16:10:47+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
+   "text": "",
+   "url": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
+   "date": "2026-12-20T18:12:36+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Scratch golfer Drayton reaches third round on debut",
+   "text": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third ",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T17:16:08+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+   "date": "2026-12-20T17:07:14+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "\"Not just a tick-box approach\": Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1BnLXo3WGRzUVU5NFhhc09seVROa2trbENLbkNXTGZtWXBLNm9pcHRHdGdYOXhVb0Ztd3J5ZkJ1dGJrQWtxbUFuZXpfUlFDbWhvSHljVEFuMVB6OVhINHc5ZjlVMzM5a3NOdWZVOHREdmJMMUZIREMtVDF6UWU0WmlZamVaMmE3M0ZHZ0pXLTMyR3hpOW4xMVlvdmh4TDV0U0phVkY4SXJhcDhocjdHdktzWW5DZlI3SzJxYWpoYkppX0pQM1JvbVNWMDBybnE2MV9TaUJhSE9LdHIybzQtU0hRd19oZw?oc=5",
+   "date": "2026-12-20T14:07:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "West Bengal mine explosion updates: Compensation to be disbursed through DMs, says Minister; 35 of 42 bodies brought to surface",
+   "text": "The search and rescue operation has faced several challenges due to the formation of hazardous gases inside the mine, extensive damage to underground ",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
+   "date": "2026-12-20T18:11:55+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "text": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T17:12:28+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+   "date": "2026-12-20T16:56:44+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "\"Befitting their office\": AIADMK's Sellur K Raju targets Minister Keerthana over attire; Vanni Arasu slams 'patriarchal mindset'",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMjJuX1ZHbEpYeGJoc0JDaW5STTZGbTVFdjNBODBFM0tXcXJKQmFheGd2SHVxSFg4Vk9QcUJvS1VzNFJMTmZnbGRWWGRfc2E3TVJRWEVQeEJJZ3A5M3k5VTZ4eExzelpZdXJUQTRJNEFDTFc2WF9MZFZONXJZTURFeWxmRWoxRHdWdG9VNTd1bDB0dkVkZl9HczFXZVhJcmxDWG11azFVSG8yM2ozZHpKbjZOV2RQYm1mZldpeTczQVlfNzhRUmdJMGRvZmpOVEZWbGZjNEdBZWRTRHVLVVB1X05fbHBqT2NZb0tXQkEwNHR2UW1uQ0RRQ2xlMl9jM015SGdqaTZzVHV5Z3M4ZXI0?oc=5",
+   "date": "2026-12-20T13:18:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Three friends killed, two critically injured as speeding car crashes on Dwarka Expressway in Gurugram",
+   "text": "The five men, all residents of Delhi, were returning from a party and heading to Gurugram for parathas when the car rammed into a roadside grill near ",
+   "url": "https://www.thehindu.com/news/cities/Delhi/three-friends-killed-two-critically-injured-as-speeding-car-crashes-on-dwarka-expressway-in-gurugram/article71838099.ece",
+   "date": "2026-12-20T18:10:11+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T16:23:27+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+   "date": "2026-12-20T16:08:03+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Bangladesh detains film actress Mahiya Mahi amid political tension",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGJZUEs5YnlLOVlUVlhsbTZEWXdTWGFpWW10UGttSWU2b0hRcWMzMFlRSlRBTGlGQm9JV3p4bVZ3Vy1oZ09lbFY2cVg3dDRiZlVSeElySEotR3c5ZkxBV21hOXlJTXc4Zjd6WnZrTHdOZDAxV0J5aTd4dUZ3MXVxLTh3Y01aX2RuVXJ4cUlOY3Y3WVRLUE1MeEpIang4MHVKdXdhUlllcG5tenA0R185V3hJMkswY0dFaTZxQQ?oc=5",
+   "date": "2026-12-20T13:10:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Singur agitation dropped from Class 8 history textbook in West Bengal",
+   "text": "BJP govt. adds references to the 2018 Darivit language agitation and social activist Barun Biswas in the book",
+   "url": "https://www.thehindu.com/news/national/west-bengal/singur-agitation-dropped-from-class-8-history-textbook-in-west-bengal/article71838945.ece",
+   "date": "2026-12-20T18:04:18+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Briefings against King over Lords plan must stop, says No 10",
+   "text": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T16:20:24+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "'A red line': Israel's new leader Eisenkot condemns violent protests",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1OWMyLXgyV2ZmWGhhYWtzd1Y4SVhaeU10WmZZUE5RcUpJZXNVQWkzdHVpM0hwOHJ4WU16TUttYl9vQnZCeFJERmU2Q3JZa1JoR1BzdEx3ckhUY091RXlBODlhX2l4cXc?oc=5",
+   "date": "2026-12-20T16:07:30+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "2375 Crore Development",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JQUtfS1p3TnVaOEI3alFtUktVNFgyOTBoTE9SRTVfTmREbzhGbkJuZk1Hc1loVmtzS2RjQ1UyczV4M2FBM3pQZ191WjY3Q0pPTkQ5S1lESFpoaHRqUVBFVVFn?oc=5",
+   "date": "2026-12-20T12:53:49+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Annamalai faces an uphill battle in Tamil Nadu’s changing political landscape",
+   "text": "The former BJP State president says his outfit is preparing to usher in a new chapter in the State’s politics. However, experts believe the political ",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-faces-an-uphill-battle-in-tamil-nadus-changing-political-landscape/article71838133.ece",
+   "date": "2026-12-20T18:02:31+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "text": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T15:50:30+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "US Senate rejects Trump's FTC pick as departing Republicans join Democrats",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5",
+   "date": "2026-12-20T16:05:17+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Diljit Dosanjh recites Rabindranath Tagore's 'Ekla Chalo Re' as he performs in Kolkata",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObXR5VDVBMkg5dlhyaTdpWHBnbks4QzdBdHQ1QXhtT0hDOU9xX3loUVhyREtIY242clJNYVlIaGhmSnlWaXE0MEVJY2hIMDNWY3JJS1VSbWtCWlFIR2toaGVobE4wS3dWaEY2TmRuOWtwZ01zallVc3pqdGl5aVJuUVQ1RFJ3c2hSTnc4QkdTM1RqTk5VM2ZBbkVNWDZkT01GQkRUdnlHbm15RElXZEItQWRfX2tWQkk4SDRrX2RySW5Ld1V4ajVDd2VHRVpfdHdjMzF3azhkYkNXTFNRUnRQT0hQZGI?oc=5",
+   "date": "2026-12-20T12:20:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Surge in unauthorised street vending reignites traders’ stir",
+   "text": "Traders dealing in textiles, household utensils, home decor items and fruits in various municipal areas of the district say the influx of street vendo",
+   "url": "https://www.thehindu.com/news/national/kerala/surge-in-unauthorised-street-vending-puts-licensed-traders-on-warpath/article71837939.ece",
+   "date": "2026-12-20T17:54:00+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T15:29:13+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pakistan says four nationals killed in Iran",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+   "date": "2026-12-20T15:47:30+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Bigg Boss 20 finale: Kanika Mann joins finalist Gullu for a special performance",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWQwT245QlBwVnBfOUdRRjBzSnU1SlJqSDM5VnZYdHZYUmhXd2dZSFdIODAzeU1adFlvWW1nQUowZDJDZmNqV0RiT05hb3hCSmxldW1FWlE5bmpNU0gtTEd5YklJcFNmVmt6blg0dmtwdDNYTGNndnlIOXZqbzlkbWtjYl91R2t0SzFyUURFVW9NT2JSb1dfZ05JZ3dmTUFTNlZuLWpsYjRDWkRCOUx0a0F3bXZHZlJQanV6Ylc4MVBvUFZkU2hRUzdweTBPY1VEUElYbkNZcElUam9UbmRWLWd3?oc=5",
+   "date": "2026-12-20T11:50:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+   "text": "The developments came amid escalating political tensions over Hasina's proposed return from India this month and protests by her banned party",
+   "url": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+   "date": "2026-12-20T17:53:47+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Root leads England to statement win in South Africa",
+   "text": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T14:42:37+00:00"
+  },
+  {
+   "source": "Reuters",
+   "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+   "date": "2026-12-20T15:46:22+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "All-party meeting held ahead of Parliament’s Winter Session; 7 sittings scheduled from Dec 21 to 30",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRlB0RHFJT0h2MFRHTTh0TjkyLWIzbUtieXk2Y0JNNl8tbXc3LWN0YVREc3RWNjJPakd6UldHVnY4Rkdic0xVb191a0hjcVJDaG1IN2JzUzBSR0NKVUFQQ0pHS1pDRGVqY2pvYUN0ZG1BZzF4MTM3ZzdEbWFJV3lNLVNIdTZiZHNJV3JZZDRsSjhuQ3c3bzRlVWFSQ3JtbFVtZHBWbGEzMDRzZU1CYjhwek44OUdocjBiT3VMNmhsTlNKZXNqcG9FM3AxMUttcWV4cVpUSTBFV0lpRURncDJfQm5ta2cxUXAtMjdtZ1h4bE1QaW9JbmY2aHFn?oc=5",
+   "date": "2026-12-20T11:25:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
+   "text": "According to the organisers, the school remains committed to empowering young women through education, discipline, values and confidence. They say its",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
+   "date": "2026-12-20T17:42:28+00:00"
   },
   {
    "source": "BBC",
@@ -16,25 +352,53 @@
    "date": "2026-12-20T13:34:53+00:00"
   },
   {
+   "source": "Reuters",
+   "title": "England beat South Africa by 218 runs to claim first test",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakR0RjV1cHVMM00wd2g1OVJwSFJibkNUbVQ1aVllVGRVMG16UGZyajhaVUFFZHFNbFdaSi1Lb2ZlS3FYcG9nTUNrOENURVRnUFc3bkVHVzZ6blFrbmJhMkpMNExwdGc1ZEFsanllS0lsY0pLWFBPa2wwU2FJc1lobnF3eFFfa2Jwc1dMYXJKblFfcGlSVWtqbGdiNFVWSmQ0WXYzM2FTeGVaYU1iaHQtSA?oc=5",
+   "date": "2026-12-20T15:08:38+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "“It will now function merely as wing of BJP”: Tejashwi Yadav targets JD(U), law and order after triple murder",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd3JjUXZocHBkbXphbTRHOHZPcnQzeFdfQVdOMG42WTk3SGt5aWphdzFyTzlHYnA5Wmp2Qmh0ZzVKbzR1R3dYZ0ZOT2dCM0Q1eWYtcDB6ZDl0b3Y2WHB4SmFKdmJReE1sNHdBWlhkNkZyUXk3LUQ0ZE5INWc5VzY3VURGbGdyVVZvRHRFQ1J5M2h1a1hGbTc3Zk9jVjVzUVRqOE0wRmVTNkN3UUU5Q3RRNThNWVMwUlhxaWEyVV9fS1d6ejR3SFdRWmprMDlSc2p6LU1haWx3QTRwdGU5Q3NQYXBYbm94MVRzbXhBZXlpZ3ZPdFNtQjhaR0NEN09obkFzZ3c?oc=5",
+   "date": "2026-12-20T11:20:00+00:00"
+  },
+  {
    "source": "The Hindu",
-   "title": "Punjab polls: Kharge announces five guarantees, promises ₹2,100 monthly for women, 400 units of free power",
-   "text": "The promises include ₹2,100 a month for women belonging to general category and ₹3,100 for Scheduled Caste women; ₹2,500 monthly for the elderly, wido",
-   "url": "https://www.thehindu.com/news/national/punjab/400-units-of-free-power-up-to-3100-for-women-among-congresss-five-poll-guarantees-in-punjab/article71837845.ece",
-   "date": "2026-12-20T14:07:51+00:00"
+   "title": "Rural Development Ministry disputes NREGA Sangharsh Morcha’s findings on employment, wages",
+   "text": "The Ministry says average employment stands at 49.44 days when work given under both VB G -RAM-G and MGNREGA is counted together and there is still 3.",
+   "url": "https://www.thehindu.com/news/national/rural-development-ministry-disputes-nrega-sangharsh-morchas-findings-on-employment-wages/article71838333.ece",
+   "date": "2026-12-20T17:38:39+00:00"
   },
   {
    "source": "BBC",
-   "title": "William dragging tree with family among festive images as Christmas card released",
+   "title": "William drags Christmas tree as family laugh in festive photos",
    "text": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
    "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-20T13:33:23+00:00"
   },
   {
-   "source": "The Hindu",
-   "title": "In a first, IIST plans sessions on space economy for Indian Economic Service officer trainees",
+   "source": "Reuters",
+   "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
    "text": "",
-   "url": "https://www.thehindu.com/news/national/kerala/in-a-first-iist-plans-sessions-on-space-economy-for-indian-economic-service-officer-trainees/article71838055.ece",
-   "date": "2026-12-20T14:07:37+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+   "date": "2026-12-20T15:02:52+00:00"
+  },
+  {
+   "source": "ANI",
+   "title": "Arab Led Raam",
+   "text": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKMnItTXBTTlZFaDFWSEs2RkdoZllFVUdxREgtUU15NFdoY3B6VWtZbW9DeEhKeE9RX1E1dzJTbWlHbldqRDBiZzd1YlBFZnZENklSLVZ3?oc=5",
+   "date": "2026-12-20T11:04:43+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+   "text": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian eco",
+   "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+   "date": "2026-12-20T17:38:00+00:00"
   },
   {
    "source": "BBC",
@@ -44,172 +408,18 @@
    "date": "2026-12-20T13:11:23+00:00"
   },
   {
-   "source": "The Hindu",
-   "title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
-   "text": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timel",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
-   "date": "2026-12-20T14:07:21+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Two men held after British man's death in Pakistan",
-   "text": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
-   "url": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T12:48:24+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Hridayaragam to take preventive healthcare to people’s doorsteps",
-   "text": "Chief Minister V.D. Satheesan will inaugurate the project and distribute Hridayaragam unique health identifier (UHID) cards",
-   "url": "https://www.thehindu.com/news/national/kerala/hridayaragam-to-take-preventive-healthcare-to-peoples-doorsteps/article71838276.ece",
-   "date": "2026-12-20T14:05:14+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Seven arrested after teenager injured in suspected shooting",
-   "text": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T12:31:31+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Three-day National Legal Fest concludes in Vijayawada",
+   "source": "Reuters",
+   "title": "US Senate fails to vote on Trump's EEOC pick",
    "text": "",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-day-national-legal-fest-concludes-in-vijayawada/article71838199.ece",
-   "date": "2026-12-20T14:05:05+00:00"
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxkNXg0UlZfMzEycWNiUUZsVXFybmR4THRTVjhReWR5bTR6TlBreTliX2JDWHMyQnJya0J2Tzl2R3Fqeno1aGdlMjd6bmFnMHdEMmRKN094YkJ2RFRwQnI5dTVqLVptNlgxemVZSHZnYVhKT1VRc2FidGU0TGlrR2MzWHpONmZRRG1JNTNwTk9faDlu?oc=5",
+   "date": "2026-12-20T14:54:14+00:00"
   },
   {
-   "source": "BBC",
-   "title": "Briefings against King over Lords plan must stop, says No 10",
-   "text": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T11:56:22+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "School student sexually assaulted inside car: one arrested",
+   "source": "ANI",
+   "title": "Csic 20",
    "text": "",
-   "url": "https://www.thehindu.com/news/national/kerala/school-student-sexually-assaulted-inside-car-one-arrested/article71838229.ece",
-   "date": "2026-12-20T14:03:21+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Jordan executes three men over deadly church shooting",
-   "text": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T11:32:25+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Two species of fish endemic to Kanniyakumari district have been assessed ‘Vulnerable’",
-   "text": "Captive breeding by Dr. M.G.R. Fisheries College and Research Institute offers hope for one of the species — Rohan’s barb. The technology can help ent",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-species-of-fish-endemic-to-kanniyakumari-district-have-been-assessed-vulnerable/article71838093.ece",
-   "date": "2026-12-20T14:01:43+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-   "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T11:14:22+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
-   "text": "Several roads have been widened in recent years, but remain without lighting, posing a threat to motorists, cattle, and pedestrians",
-   "url": "https://www.thehindu.com/news/cities/chennai/highway-roads-on-chennais-outskirts-need-lighting-say-residents/article71836078.ece",
-   "date": "2026-12-20T14:00:29+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "text": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T09:37:08+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Telangana govt. institutions shine at 112th SKOCH Summit",
-   "text": "",
-   "url": "https://www.thehindu.com/news/national/telangana/telangana-govt-institutions-shine-at-112th-skoch-summit/article71838186.ece",
-   "date": "2026-12-20T13:59:03+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "New Zealand declare to set up thrilling finish v Australia",
-   "text": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T09:05:24+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Collector suspends Midthur Tahsildar over land mutation irregularities, Collector Rajakumari",
-   "text": "Suspension is part of disciplinary proceedings and will remain in effect until the completion of further inquiry, says an official press release; Midt",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
-   "date": "2026-12-20T13:58:41+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Doctors could have saved my husband's life - but they let him die",
-   "text": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-   "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T07:27:37+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Thousands of devotees pass through Vaikunta Dwaram at Tirumala on Vaikunta Ekadasi",
-   "text": "The TTD aims to complete darshan within three to four hours for devotees reporting in their allotted slots, its Executive Officer says",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-of-devotees-pass-through-vaikunta-dwaram-at-tirumala-on-vaikunta-ekadasi/article71837791.ece",
-   "date": "2026-12-20T13:58:25+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-   "text": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T06:37:35+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "India’s ignominious top three: Chennai ranked third in road accidents; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
-   "text": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Tho",
-   "url": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
-   "date": "2026-12-20T13:58:09+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "text": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T05:26:43+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Thomas Isaac criticises Keralam Higher Education Secretary over remarks on CET",
-   "text": "Former Keralam Finance Minister demands that B. Ashok withdraw his remarks against College of Engineering Thiruvananthapuram or that Higher Education ",
-   "url": "https://www.thehindu.com/news/national/kerala/thomas-isaac-criticises-keralam-higher-education-secretary-over-remarks-on-cet/article71838236.ece",
-   "date": "2026-12-20T13:56:29+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T04:15:07+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "title": "Traffic diversion for construction of Railway Under Bridges in Mysuru",
-   "text": "The traffic diversions will remain in force till December 31",
-   "url": "https://www.thehindu.com/news/national/karnataka/traffic-diversion-for-construction-of-railway-under-bridges-in-mysuru/article71837999.ece",
-   "date": "2026-12-20T13:56:06+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T02:00:53+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSY3BmNHFyNHdpbU1pQWRpR1JXUzBBWHUwOFhBeFFYa0J4bTlIMktTU1RkVVkwTWl4M3lNUGtZNWpRZGx3RURHbzNlenozUQ?oc=5",
+   "date": "2026-12-20T11:00:57+00:00"
   }
  ]
 }
